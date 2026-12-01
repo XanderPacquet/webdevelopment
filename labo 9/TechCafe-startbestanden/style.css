@@ -1,0 +1,54 @@
+/* Schrijf hier je CSS. */
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f5f0e9;
+    color: #42382e;
+}
+
+header{
+    text-align: center;
+    padding: 20px;
+    background-color: #563b29 ;
+    color: white;
+}
+nav ul{
+    background-color: #79543a;
+    text-align: center;
+    list-style:none;
+    margin-top: auto;
+}
+nav ul li{
+    display: inline-block;
+    color: white;
+    padding: 10px;
+}
+nav a{
+    text-decoration: none;
+    color: white;
+}
+nav a:hover{
+    background-color: #986b47;
+    padding: 10px;
+}
+
+#workshop{
+    width: 460px;
+    padding: 25px;
+    margin: auto;
+    margin-top: 15px;
+    border: 2px solid #c9b8a5;
+    background-color: white;
+    border-radius: 15px;
+}
+/*#workshop h1{*/
+/*    text-decoration: TOP;*/
+/*}*/
+main>p{
+    text-decoration: inherit;
+}
+
+.status,.full{
+    color: red;
+}
+
+/*invraag: 20+2+460+2+20 */
